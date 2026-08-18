@@ -19,7 +19,8 @@ function getComputerChoice() {
 
 function getHumanChoice() {
     let userChoice = prompt("Choose rock, paper, or scissors");
-    return String(userChoice.toLowerCase());
+    userChoice = userChoice.toLowerCase().toString();
+    return userChoice;
 };
 
 function playRound(humanChoice, computerChoice){
